@@ -1,5 +1,7 @@
 # The Degni–Drisko conjecture at odd prime lengths
 
+> **This repository has been superseded.** See [degni-drisko-conjecture](https://github.com/emzeay/degni-drisko-conjecture) instead, which proves the conjecture at every length, without the Tiozzo hypotheses used here. This repository is kept for reference.
+
 A proof of the odd-prime case of **Degni and Drisko's conjecture** on binary necklaces in reflected Gray code order, formalized in Lean 4.
 
 **Preliminary manuscript.** The proof is an early draft shared for feedback. The exposition may change as the argument is revised and simplified. Lean's kernel has checked the formal proof with two results from Tiozzo's work, listed below, as explicit hypotheses. External independent mathematical review has *not* been completed.
