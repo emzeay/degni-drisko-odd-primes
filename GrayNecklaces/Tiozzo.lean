@@ -12,7 +12,7 @@ DOI: <https://doi.org/10.1016/j.aim.2014.12.033> · Full text:
 
 This file contains definitions only.  The propositions `Theorem87` and `TuningNesting` enter the
 proof as explicit hypotheses of `GrayNecklaces.oddPrimeDegniDrisko`.  See `README.md` and
-Section 8 of `proof.pdf`.
+Section 8 of `proof-ai-generated.pdf`.
 
 ## Conventions
 

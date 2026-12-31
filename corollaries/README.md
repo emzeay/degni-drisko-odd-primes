@@ -1,6 +1,6 @@
 # Corollaries
 
-Two open problems from [Mütze's survey of combinatorial Gray codes](https://arxiv.org/abs/2202.01280) follow from the odd-prime Degni–Drisko theorem. The Lean files here are a separate library, so the main theorem builds and audits on its own. Section 7 of [proof.pdf](../proof.pdf) summarizes them.
+Two open problems from [Mütze's survey of combinatorial Gray codes](https://arxiv.org/abs/2202.01280) follow from the odd-prime Degni–Drisko theorem. The Lean files here are a separate library, so the main theorem builds and audits on its own. Section 7 of [proof-ai-generated.pdf](../proof-ai-generated.pdf) summarizes them.
 
 ## Verification
 

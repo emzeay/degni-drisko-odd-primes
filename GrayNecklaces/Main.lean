@@ -6,7 +6,7 @@ public import GrayNecklaces.NoLargeWindow
 # The odd-prime Degni–Drisko theorem
 
 The theorem takes two statements of Tiozzo (2015) as explicit hypotheses.  Their exact form is in
-`GrayNecklaces/Tiozzo.lean`, and the citations are in Section 8 of `proof.pdf`.  The equality of the
+`GrayNecklaces/Tiozzo.lean`, and the citations are in Section 8 of `proof-ai-generated.pdf`.  The equality of the
 two leader sets, which also follows from the Degni–Drisko pairing (their Corollaries 3.10 and 4.3),
 is proved in `GrayNecklaces.sieve` and stated as `GrayNecklaces.leader_sub_iff_add`.
 -/

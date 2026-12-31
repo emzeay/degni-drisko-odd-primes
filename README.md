@@ -6,9 +6,9 @@ A proof of the odd-prime case of **Degni and Drisko's conjecture** on binary nec
 
 **Preliminary manuscript.** The proof is an early draft shared for feedback. The exposition may change as the argument is revised and simplified. Lean's kernel has checked the formal proof with two results from Tiozzo's work, listed below, as explicit hypotheses. External independent mathematical review has *not* been completed.
 
-**Reading the result.** The draft in [proof.pdf](proof.pdf) states the theorem and gives the mathematical proof. The verification commands and a guide to the Lean modules are below.
+**Reading the result.** The draft in [proof-ai-generated.pdf](proof-ai-generated.pdf) states the theorem and gives the mathematical proof. The verification commands and a guide to the Lean modules are below.
 
-**AI disclosure.** Various AI tools assisted with mathematical exploration, checking arguments, drafting the manuscript, and developing the Lean formalization.
+**AI disclosure.** The manuscript was generated with substantial AI assistance. AI tools also assisted with mathematical exploration, checking arguments, and developing the Lean formalization. Citations and attribution to prior work may be incomplete. Corrections and additional references are welcome.
 
 ## Statement
 
@@ -50,7 +50,7 @@ GrayNecklaces.oddPrimeDegniDrisko :
   Tiozzo.Theorem87 → Tiozzo.TuningNesting → OddPrimeDegniDrisko
 ```
 
-Two results from Tiozzo's work are explicit hypotheses. The sieve and the equality of leader sets use only the first. The second enters only in the reflection argument of Sections 4–6. Both are stated and cited in [GrayNecklaces/Tiozzo.lean](GrayNecklaces/Tiozzo.lean) and in Section 8 of [proof.pdf](proof.pdf):
+Two results from Tiozzo's work are explicit hypotheses. The sieve and the equality of leader sets use only the first. The second enters only in the reflection argument of Sections 4–6. Both are stated and cited in [GrayNecklaces/Tiozzo.lean](GrayNecklaces/Tiozzo.lean) and in Section 8 of [proof-ai-generated.pdf](proof-ai-generated.pdf):
 
 1. `Tiozzo.Theorem87` gives the endpoints of the real hyperbolic windows from the dyadic pseudocenter. It is Theorem 8.7 of G. Tiozzo, *Topological entropy of quadratic polynomials and dimension of sections of the Mandelbrot set*, Adv. Math. 273 (2015) ([doi:10.1016/j.aim.2014.12.033](https://doi.org/10.1016/j.aim.2014.12.033)), applied to an interval that is itself a real hyperbolic window. That the windows are exactly the gaps of the real parameter angles comes from Proposition 8.4, its proof, and §8.1. Tiozzo derives Theorem 8.7 from Proposition 3 of C. Bonanno, C. Carminati, S. Isola and G. Tiozzo, *Dynamics of continued fractions and kneading sequences of unimodal maps*, Discrete Contin. Dyn. Syst. 33 (2013) ([doi:10.3934/dcds.2013.33.1313](https://doi.org/10.3934/dcds.2013.33.1313)).
 2. `Tiozzo.TuningNesting` says that overlapping real tuning windows are nested. Tiozzo states this in §9 of the same paper without proof. Lemma 15 of C. Carminati and G. Tiozzo, *Tuning and plateaux for the entropy of α-continued fractions*, Nonlinearity 26 (2013) ([doi:10.1088/0951-7715/26/4/1049](https://doi.org/10.1088/0951-7715/26/4/1049)), proves the corresponding statement for α-continued fractions, and their Propositions 42 and 43 relate those windows to the real slice. The transfer of their lemma to the real slice is not written out there.
@@ -59,7 +59,7 @@ To trust the result, a reader checks the conclusion `OddPrimeDegniDrisko` in [Gr
 
 ## Reading the proof
 
-Start with [proof.pdf](proof.pdf). The signed distance of an integer modulo $M$ is its distance to the nearest multiple of $M$, and a signed leader modulo $M$ is a positive integer that equals the least positive signed distance in its orbit under doubling. The proof translates necklace representatives into orbits of signed doubling. Adjacency of consecutive representatives becomes a reflection identity for consecutive signed leaders. A sieve by dyadic windows describes the leaders, and a covering bound for a capped tent map produces the surviving rank that forces the reflection. The proof does not assume Degni and Drisko's pairing of odd and even representatives (their Corollaries 3.10 and 4.3). The sieve proves, using Theorem 8.7, that the odd signed leaders below $2^p/3$ are the same modulo $2^p-1$ and $2^p+1$ (`GrayNecklaces.sieve`, `GrayNecklaces.leader_sub_iff_add`).
+Start with [proof-ai-generated.pdf](proof-ai-generated.pdf). The signed distance of an integer modulo $M$ is its distance to the nearest multiple of $M$, and a signed leader modulo $M$ is a positive integer that equals the least positive signed distance in its orbit under doubling. The proof translates necklace representatives into orbits of signed doubling. Adjacency of consecutive representatives becomes a reflection identity for consecutive signed leaders. A sieve by dyadic windows describes the leaders, and a covering bound for a capped tent map produces the surviving rank that forces the reflection. The proof does not assume Degni and Drisko's pairing of odd and even representatives (their Corollaries 3.10 and 4.3). The sieve proves, using Theorem 8.7, that the odd signed leaders below $2^p/3$ are the same modulo $2^p-1$ and $2^p+1$ (`GrayNecklaces.sieve`, `GrayNecklaces.leader_sub_iff_add`).
 
 For a route through the formalization:
 
