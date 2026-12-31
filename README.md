@@ -69,6 +69,8 @@ For a route through the formalization:
 4. [TentOrbit](GrayNecklaces/TentOrbit.lean), [TentDyn](GrayNecklaces/TentDyn.lean), [TentRet](GrayNecklaces/TentRet.lean), [TentGrowth](GrayNecklaces/TentGrowth.lean) and [TentCover](GrayNecklaces/TentCover.lean) prove the finite-time covering lemma for the capped tent map (Section 5).
 5. [The mask](GrayNecklaces/Mask.lean) bounds gaps between smaller-scale survivors. [MaskSurvivor](GrayNecklaces/MaskSurvivor.lean), [GapSurvivor](GrayNecklaces/GapSurvivor.lean), [Extraction](GrayNecklaces/Extraction.lean), [NegativePhase](GrayNecklaces/NegativePhase.lean), [Truncation](GrayNecklaces/Truncation.lean), [WingArithmetic](GrayNecklaces/WingArithmetic.lean) and [WingContradiction](GrayNecklaces/WingContradiction.lean) find a survivor before the first large window. [NoLargeWindow](GrayNecklaces/NoLargeWindow.lean) concludes the reflection property (Section 6).
 
-## License
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
 
 Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
